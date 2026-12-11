@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+ 
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(120deg, #cc295d, #8c1d9f);
+            color: #4a2942;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+        }
+ 
+        .box {
+            background: rgba(255, 255, 255, 0.85);
+            padding: 40px 60px;
+            border-radius: 16px;
+            text-align: center;
+            max-width: 500px;
+        }
+ 
+        h1 {
+            color: #ad4646;
+        }
+ 
+        a {
+            color: #ad4646;
+            font-weight: bold;
+        }
+ 
+        #today {
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+ 
+<body>
+    <div class="box">
+        <h1>Tamara Trajcheska</h1>
+ 
+        <p>Information Systems, Visualization,
+        Digital Multimedia and Animation (ISVMA)</p>
+ 
+        <p>University of Information Science and Technology
+        "St. Paul the Apostle" - Ohrid</p>
+ 
+        <p>I use Google Drive every day to store, access
+        and share my files. It is an example of
+        <b>Software as a Service (SaaS).</b></p>
+ 
+        <p id="today"></p>
+ 
+        <a href="index.html">Back to Home</a>
+    </div>
+ 
+    <script>
+        document.getElementById("today").textContent =
+            "Updated: " + new Date().toLocaleDateString();
+    </script>
+</body>
+</html>
